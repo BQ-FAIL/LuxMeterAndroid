@@ -21,7 +21,7 @@ jobs:
 
       - name: Extract project
         run: |
-          unzip -o LuxMeterAndroid_Help_FIXED.zip -d .
+          unzip -o LuxMeterAndroid_Help_v1.2.zip -d .
           
       - name: Build APK
         run: gradle -p LuxMeterAndroid :app:assembleDebug
